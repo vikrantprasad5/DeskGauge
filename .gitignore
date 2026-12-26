@@ -1,0 +1,7 @@
+bin/
+obj/
+app/
+.vs/
+*.log
+sensors.txt
+settings.json
