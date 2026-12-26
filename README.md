@@ -58,3 +58,7 @@ To uninstall, untick **Start with Windows**, exit the widget, then delete that f
 ## Credits
 
 Uses [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0) for CPU and motherboard sensors.
+
+## License
+
+[MIT](LICENSE)
